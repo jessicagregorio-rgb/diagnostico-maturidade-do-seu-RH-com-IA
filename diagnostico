@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    {{ standard_header_includes }}
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Diagnóstico de Maturidade em IA | Gupy 360</title>
+
+    <style>
+      :root {
+        --blue: #002b5c;
+        --green: #cdff82;
+        --ink: #111317;
+        --muted: #6b7280;
+        --bg: #f9fafb;
+        --radius: 16px;
+      }
+
+      body {
+        font-family: "Inter", Arial, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        margin: 0;
+      }
+
+      .container {
+        max-width: 850px;
+        margin: 70px auto;
+        padding: 0 24px;
+      }
+
+      h1 {
+        color: var(--blue);
+        font-size: 32px;
+        margin-bottom: 12px;
+        text-align: center;
+      }
+
+      p.subtitle {
+        color: var(--muted);
+        font-size: 17px;
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .question {
+        background: #fff;
+        padding: 28px;
+        border-radius: var(--radius);
+        box-shadow: 0 3px 16px rgba(0, 0, 0, 0.05);
+        margin-bottom: 24px;
+      }
+
+      .question h3 {
+        color: var(--blue);
+        font-size: 18px;
+        margin-bottom: 14px;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 8px;
+        cursor: pointer;
+        font-size: 15px;
+      }
+
+      input[type="radio"] {
+        accent-color: var(--green);
+        margin-right: 6px;
+      }
+
+      .cta {
+        display: inline-block;
+        background: var(--green);
+        color: var(--ink);
+        font-weight: 600;
+        padding: 14px 26px;
+        border-radius: var(--radius);
+        text-decoration: none;
+        font-size: 16px;
+        transition: 0.3s;
+        margin-top: 20px;
+      }
+
+      .cta:hover {
+        filter: brightness(0.95);
+      }
+
+      .footer {
+        margin-top: 60px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 13px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Descubra o nível de maturidade do seu RH com IA</h1>
+      <p class="subtitle">
+        Responda a 6 perguntas rápidas e receba um diagnóstico personalizado
+        sobre como sua empresa pode evoluir com IA na gestão de pessoas.
+      </p>
+
+      <form id="diagnosticoForm">
+        <div class="question">
+          <h3>1) Como você descreveria o momento atual do seu RH?</h3>
+          <label><input type="radio" name="q1" value="15" />Ainda estamos estruturando processos básicos</label>
+          <label><input type="radio" name="q1" value="25" />Já usamos tecnologia em algumas etapas do RH</label>
+          <label><input type="radio" name="q1" value="32" />Temos processos bem definidos e buscamos mais eficiência</label>
+          <label><input type="radio" name="q1" value="40" />Estamos prontos para avançar com IA de forma estratégica</label>
+        </div>
+
+        <div class="question">
+          <h3>2) Qual dessas frentes é prioridade para o seu RH hoje?</h3>
+          <label><input type="radio" name="q2" value="4" />Atrair e contratar mais rápido</label>
+          <label><input type="radio" name="q2" value="7" />Engajar e reter talentos</label>
+          <label><input type="radio" name="q2" value="10" />Desenvolver habilidades internas</label>
+          <label><input type="radio" name="q2" value="6" />Melhorar a experiência do colaborador</label>
+        </div>
+
+        <div class="question">
+          <h3>3) Seu RH hoje usa dados e IA para apoiar decisões estratégicas?</h3>
+          <label><input type="radio" name="q3" value="0" />Ainda usamos apenas percepções humanas como base</label>
+          <label><input type="radio" name="q3" value="10" />Usamos dados pontualmente, ainda sem IA</label>
+          <label><input type="radio" name="q3" value="20" />Já aplicamos IA em algumas análises e recomendações</label>
+          <label><input type="radio" name="q3" value="25" />Integramos IA e dados de forma consistente, sempre com validação humana</label>
+        </div>
+
+        <div class="question">
+          <h3>4) Seu time já identifica talentos internos com apoio de dados ou IA?</h3>
+          <label><input type="radio" name="q4" value="0" />Ainda não temos visibilidade sobre isso</label>
+          <label><input type="radio" name="q4" value="8" />Fazemos análises pontuais de desempenho e potencial</label>
+          <label><input type="radio" name="q4" value="15" />Já começamos a usar dados para mapeamento interno</label>
+          <label><input type="radio" name="q4" value="20" />Usamos IA para apoiar decisões sobre mobilidade e desenvolvimento interno</label>
+        </div>
+
+        <div class="question">
+          <h3>5) Qual seria o maior ganho para o seu RH hoje?</h3>
+          <label><input type="radio" name="q5" value="5" />Agilidade nas entregas e tomadas de decisão</label>
+          <label><input type="radio" name="q5" value="6" />Maior engajamento das pessoas</label>
+          <label><input type="radio" name="q5" value="8" />Eficiência operacional e menos retrabalho</label>
+          <label><input type="radio" name="q5" value="10" />Estratégia de longo prazo apoiada por dados e IA</label>
+        </div>
+
+        <div class="question">
+          <h3>6) Quer receber um diagnóstico gratuito sobre o potencial do seu RH com IA?</h3>
+          <label><input type="radio" name="q6" value="3" />Ainda estou explorando e quero ver cases reais</label>
+          <label><input type="radio" name="q6" value="4" />Sim, quero entender meu nível de maturidade</label>
+          <label><input type="radio" name="q6" value="5" />Sim, mas quero começar pela frente mais urgente</label>
+        </div>
+
+        <div style="text-align:center;">
+          <a href="#" id="nextButton" class="cta">Avançar para receber meu diagnóstico →</a>
+        </div>
+      </form>
+
+      <div id="hubspot-form" style="display:none; margin-top:50px; text-align:center;">
+        <h3 style="color:var(--blue);">Preencha seus dados para ver o resultado do diagnóstico</h3>
+        <div id="hubspotFormContainer" style="margin-top:20px;"></div>
+      </div>
+
+      <div class="footer">© Gupy 2025 — Gupy 360 | Diagnóstico de Maturidade em IA</div>
+    </div>
+
+    <script src="https://js.hsforms.net/forms/v2.js"></script>
+    <script>
+      document.getElementById("nextButton").addEventListener("click", function (e) {
+        e.preventDefault();
+
+        let total = 0;
+        for (let i = 1; i <= 6; i++) {
+          const q = document.querySelector(`input[name='q${i}']:checked`);
+          if (q) total += parseInt(q.value);
+        }
+
+        if (total === 0) {
+          alert("Por favor, responda todas as perguntas antes de continuar :)");
+          return;
+        }
+
+        localStorage.setItem("scoreMaturidadeGupy360", total);
+
+        document.getElementById("diagnosticoForm").style.display = "none";
+        document.getElementById("hubspot-form").style.display = "block";
+
+        hbspt.forms.create({
+          region: "na1",
+          portalId: "50648411",
+          formId: "9f694270-cebe-4a12-99f7-ddd69ab28e80",
+          target: "#hubspotFormContainer",
+          onFormSubmitted: function () {
+            window.location.href =
+              "https://50648411.hs-sites.com/resultados-diagn%C3%B3stico-de-maturidade-de-ia-no-rh";
+          },
+        });
+      });
+    </script>
+
+    {{ standard_footer_includes }}
+  </body>
+</html>
